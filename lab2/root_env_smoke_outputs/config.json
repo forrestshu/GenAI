@@ -1,0 +1,14 @@
+{
+  "data_dir": "/Users/forrestshu/Database/Coursework Datasets/Face_Attributes_Data/Image",
+  "output_dir": "lab2/root_env_smoke_outputs",
+  "image_size": 64,
+  "batch_size": 32,
+  "latent_dim": 100,
+  "beta": 1.0,
+  "epochs": 1,
+  "learning_rate": 0.001,
+  "val_ratio": 0.1,
+  "num_workers": 0,
+  "seed": 42,
+  "limit_images": 64
+}

@@ -1,0 +1,41 @@
+{
+  "device": "mps",
+  "dataset_size": 64,
+  "train_size": 58,
+  "val_size": 6,
+  "best_val_loss": 0.083177849650383,
+  "config": {
+    "data_dir": "/Users/forrestshu/Database/Coursework Datasets/Face_Attributes_Data/Image",
+    "output_dir": "lab2/root_env_smoke_outputs",
+    "image_size": 64,
+    "batch_size": 32,
+    "latent_dim": 100,
+    "beta": 1.0,
+    "epochs": 1,
+    "learning_rate": 0.001,
+    "val_ratio": 0.1,
+    "num_workers": 0,
+    "seed": 42,
+    "limit_images": 64
+  },
+  "history": {
+    "train_loss": [
+      0.10887759410101792
+    ],
+    "val_loss": [
+      0.083177849650383
+    ],
+    "train_mse": [
+      0.08497806098954432
+    ],
+    "val_mse": [
+      0.08092836290597916
+    ],
+    "train_kl": [
+      0.023899536322930764
+    ],
+    "val_kl": [
+      0.0022494893055409193
+    ]
+  }
+}
