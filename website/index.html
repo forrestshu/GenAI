@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="个人作品集与介绍 — 创意开发者、设计师与探索者" />
+  <title>张明 · 个人主页</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="aurora" aria-hidden="true">
+    <div class="aurora__blob aurora__blob--1"></div>
+    <div class="aurora__blob aurora__blob--2"></div>
+    <div class="aurora__blob aurora__blob--3"></div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#hero" class="nav__logo">
+        <span class="nav__logo-mark">Z</span>
+        <span class="nav__logo-text">张明</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about" class="nav__link">关于</a>
+        <a href="#skills" class="nav__link">技能</a>
+        <a href="#projects" class="nav__link">作品</a>
+        <a href="#contact" class="nav__link nav__link--cta">联系我</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <p class="hero__eyebrow">
+            <span class="hero__status"></span>
+            开放合作中
+          </p>
+          <h1 class="hero__title">
+            你好，我是
+            <span class="gradient-text">张明</span>
+          </h1>
+          <p class="hero__subtitle">
+            全栈开发者 &amp; 产品设计师<br />
+            用代码与美学，构建有温度的数字体验
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">查看作品</a>
+            <a href="#contact" class="btn btn--ghost">开始合作</a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <span class="hero__stat-num" data-count="5">0</span>
+              <span class="hero__stat-label">年经验</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-num" data-count="30">0</span>
+              <span class="hero__stat-label">完成项目</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-num" data-count="12">0</span>
+              <span class="hero__stat-label">技术栈</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual reveal reveal--delay">
+          <div class="hero__card">
+            <div class="hero__avatar">
+              <div class="hero__avatar-ring"></div>
+              <div class="hero__avatar-inner">
+                <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <circle cx="60" cy="45" r="22" fill="url(#avatarGrad)" />
+                  <ellipse cx="60" cy="95" rx="35" ry="28" fill="url(#avatarGrad)" />
+                  <defs>
+                    <linearGradient id="avatarGrad" x1="0" y1="0" x2="120" y2="120">
+                      <stop stop-color="#7c3aed" />
+                      <stop offset="1" stop-color="#06b6d4" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+            </div>
+            <div class="hero__card-tags">
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Figma</span>
+            </div>
+            <p class="hero__card-quote">"设计是思考，代码是表达。"</p>
+          </div>
+          <div class="hero__float hero__float--1">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="hero__float hero__float--2">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M9 9h6v6H9z" fill="currentColor" opacity="0.5"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="向下滚动">
+        <span>探索更多</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">关于我</span>
+          <h2 class="section__title">热爱创造，<br />专注体验</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p>
+              我是一名充满好奇心的全栈开发者，拥有计算机科学背景与深厚的设计审美。
+              我相信优秀的数字产品源于技术与美学的完美融合。
+            </p>
+            <p>
+              从概念原型到上线部署，我享受将想法变为现实的每一个瞬间。
+              目前专注于 Web 应用、设计系统与 AI 驱动的产品体验。
+            </p>
+            <ul class="about__highlights">
+              <li>
+                <span class="about__icon">✦</span>
+                用户体验优先的产品思维
+              </li>
+              <li>
+                <span class="about__icon">✦</span>
+                敏捷迭代与工程化最佳实践
+              </li>
+              <li>
+                <span class="about__icon">✦</span>
+                跨团队协作与沟通能力
+              </li>
+            </ul>
+          </div>
+          <div class="about__cards reveal reveal--delay">
+            <div class="glass-card">
+              <span class="glass-card__icon">🎯</span>
+              <h3>使命</h3>
+              <p>用技术赋能创意，让每一次交互都令人愉悦。</p>
+            </div>
+            <div class="glass-card">
+              <span class="glass-card__icon">💡</span>
+              <h3>理念</h3>
+              <p>简洁即力量，细节决定品质，持续学习永不止步。</p>
+            </div>
+            <div class="glass-card glass-card--wide">
+              <span class="glass-card__icon">🌍</span>
+              <h3>所在地</h3>
+              <p>中国 · 上海 — 远程协作欢迎全球客户</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">技能专长</span>
+          <h2 class="section__title">技术工具箱</h2>
+        </div>
+        <div class="skills__grid">
+          <div class="skill-card reveal">
+            <div class="skill-card__header">
+              <span class="skill-card__emoji">⚡</span>
+              <h3>前端开发</h3>
+            </div>
+            <div class="skill-card__tags">
+              <span>React</span><span>Vue</span><span>TypeScript</span>
+              <span>Next.js</span><span>Tailwind</span><span>Three.js</span>
+            </div>
+            <div class="skill-card__bar"><div class="skill-card__fill" data-width="92"></div></div>
+          </div>
+          <div class="skill-card reveal reveal--delay">
+            <div class="skill-card__header">
+              <span class="skill-card__emoji">🔧</span>
+              <h3>后端 &amp; 运维</h3>
+            </div>
+            <div class="skill-card__tags">
+              <span>Node.js</span><span>Python</span><span>PostgreSQL</span>
+              <span>Docker</span><span>AWS</span><span>Redis</span>
+            </div>
+            <div class="skill-card__bar"><div class="skill-card__fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-card reveal reveal--delay-2">
+            <div class="skill-card__header">
+              <span class="skill-card__emoji">🎨</span>
+              <h3>设计与产品</h3>
+            </div>
+            <div class="skill-card__tags">
+              <span>Figma</span><span>UI/UX</span><span>设计系统</span>
+              <span>原型设计</span><span>动效</span><span>品牌</span>
+            </div>
+            <div class="skill-card__bar"><div class="skill-card__fill" data-width="88"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">精选作品</span>
+          <h2 class="section__title">近期项目</h2>
+        </div>
+        <div class="projects__grid">
+          <article class="project-card reveal">
+            <div class="project-card__visual project-card__visual--1">
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="查看项目详情">→</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag tag--sm">Web App</span>
+                <span class="project-card__year">2025</span>
+              </div>
+              <h3>FlowSpace</h3>
+              <p>团队协作与项目管理平台，支持实时协作、看板视图与智能任务分配。</p>
+              <div class="project-card__tech">
+                <span>React</span><span>Node.js</span><span>WebSocket</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal reveal--delay">
+            <div class="project-card__visual project-card__visual--2">
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="查看项目详情">→</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag tag--sm">AI Product</span>
+                <span class="project-card__year">2025</span>
+              </div>
+              <h3>MindCanvas</h3>
+              <p>AI 驱动的创意画布，将自然语言转化为可视化思维导图与设计稿。</p>
+              <div class="project-card__tech">
+                <span>Next.js</span><span>OpenAI</span><span>D3.js</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal reveal--delay-2">
+            <div class="project-card__visual project-card__visual--3">
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="查看项目详情">→</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag tag--sm">Mobile</span>
+                <span class="project-card__year">2024</span>
+              </div>
+              <h3>PulseFit</h3>
+              <p>健康追踪应用，整合运动数据、营养分析与个性化训练计划推荐。</p>
+              <div class="project-card__tech">
+                <span>React Native</span><span>GraphQL</span><span>HealthKit</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <div class="contact__wrapper reveal">
+          <div class="contact__content">
+            <span class="section__label">联系方式</span>
+            <h2 class="section__title">一起创造<br /><span class="gradient-text">非凡之物</span></h2>
+            <p class="contact__desc">
+              无论是新项目合作、技术咨询，还是仅仅想打个招呼——
+              我都很乐意与你交流。
+            </p>
+            <div class="contact__links">
+              <a href="mailto:hello@zhangming.dev" class="contact__item">
+                <span class="contact__item-icon">✉️</span>
+                <span>
+                  <small>邮箱</small>
+                  hello@zhangming.dev
+                </span>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact__item">
+                <span class="contact__item-icon">🔗</span>
+                <span>
+                  <small>GitHub</small>
+                  @zhangming
+                </span>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact__item">
+                <span class="contact__item-icon">💼</span>
+                <span>
+                  <small>LinkedIn</small>
+                  张明
+                </span>
+              </a>
+            </div>
+          </div>
+          <form class="contact__form" id="contactForm">
+            <div class="form-group">
+              <label for="name">姓名</label>
+              <input type="text" id="name" name="name" placeholder="你的名字" required />
+            </div>
+            <div class="form-group">
+              <label for="email">邮箱</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">留言</label>
+              <textarea id="message" name="message" rows="4" placeholder="说说你的想法..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              发送消息
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <p class="form__success" id="formSuccess" hidden>感谢你的留言！我会尽快回复。</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 张明. 用心构建。</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Twitter">𝕏</a>
+        <a href="#" aria-label="Dribbble">◉</a>
+        <a href="#" aria-label="微博">微</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
